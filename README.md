@@ -1,8 +1,6 @@
-# What moved gender inequality in Latin America and the Caribbean?
+# Gender inequality in Latin America and the Caribbean, 2000 to 2025
 
-Analysis of UNDP's Gender Inequality Index for 24 countries, 2000 to 2025, with a closer look at Mexico.
-
-**Question:** where has gender inequality fallen most, which parts of the index drove the fall, and what holds Mexico back?
+I rebuilt UNDP's Gender Inequality Index for 24 countries to measure where it fell most and which of its five parts drove the fall, with a closer look at Mexico.
 
 ## Main findings
 
@@ -19,7 +17,7 @@ Full findings, programme suggestions and limits are in [Report.md](Report.md).
 
 1. One fixed group of countries with complete data, so the sample does not change over time.
 2. The index is rebuilt from its five parts and matches UNDP's values within 0.0005.
-3. A Shapley decomposition splits the change between the parts. It is descriptive, not causal.
+3. A Shapley decomposition splits the change between the parts. It is descriptive and does not show causes.
 
 ## Files
 
