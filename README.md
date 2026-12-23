@@ -32,13 +32,17 @@ Full findings, programme suggestions and limits are in [Report.md](Report.md).
 ## Run it
 
 ```
-pip install pandas numpy matplotlib jupyter
+pip install -r requirements.txt
 jupyter notebook gender-inequality-project.ipynb
 ```
 
 ## About this version
 
 This project began in 2024 as my final project for the Bedu data science bootcamp. I rebuilt it in December 2026. The first version dropped every country with a missing value, which left 89 of 195 countries and only 3 from Europe, so its averages were not representative.
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE). It does not cover the UNDP data.
 
 ## Data credit
 
